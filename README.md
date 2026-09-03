@@ -2,7 +2,8 @@
 
 > **Dự án:** Trợ lý AI hỗ trợ chủ xe điện (EV) lập kế hoạch hành trình, tìm trạm sạc & tối ưu lộ trình real-time.  
 > **Chương trình:** VinUniversity AI Talent Program 2026 — Track 1: AI Product Management  
-> **Repository chính thức:** `Track1_Day27_TeamBMV_EVAgent`
+> **Repository chính thức:** `Track1_Day27_TeamBMV_EVAgent`  
+> **File bài làm chính thức Day 27:** `Day27_AI-Team-Lab_BMV.pdf` (Chính xác 04 trang chuẩn Rubric)
 
 ---
 
@@ -12,12 +13,13 @@
 * **Số lượng thành viên:** 5 thành viên (tuân thủ quy định 3–5 thành viên)
 
 ### Danh sách thành viên:
-1. **Hoàng Thị Trà My** (MHV: `2A202601290`) — **Trưởng nhóm / Người tổng hợp**  
-   *(Chịu trách nhiệm tạo repository, điều phối công việc nhóm, tổng hợp và đảm bảo các artefact đầu ra được cập nhật đầy đủ, đồng bộ).*
-2. **Hoàng Văn Quang** (MHV: `2A202601334`) — Thành viên
-3. **Nguyễn Thị Việt Vinh** (MHV: `2A202601836`) — Thành viên
-4. **Tạ Hồng Quí** (MHV: `2A202601538`) — Thành viên
-5. **Lê Ngọc Minh** (MHV: `2A202601228`) — Thành viên
+1. **Hoàng Thị Trà My** (MHV: `2A202601290`) — **Trưởng nhóm / AI Product Lead**  
+   *(Chịu trách nhiệm tạo repository, điều phối công việc nhóm, tổng hợp và đảm bảo các artefact đầu ra được cập nhật đầy đủ, đồng bộ; phụ trách Product, Metrics & Unit Economics).*
+2. **Nguyễn Thị Việt Vinh** (MHV: `2A202601836`) — **Thành viên / Growth & Operations Lead**  
+   *(Phụ trách quản trị cộng đồng 30 tài xế Beta Test, điều phối Activation D1 và hợp tác kênh phân phối Partner-Led).*
+3. **Hoàng Văn Quang** (MHV: `2A202601334`) — **Thành viên**
+4. **Tạ Hồng Quí** (MHV: `2A202601538`) — **Thành viên**
+5. **Lê Ngọc Minh** (MHV: `2A202601228`) — **Thành viên**
 
 ---
 
@@ -50,16 +52,34 @@ Trong 1–3 tháng tới, team hướng tới việc hoàn thành 3 Cổng gác 
 
 ---
 
-## 📝 4. Format Làm Bài & Quy Chuẩn Artefacts (Deliverables Format)
+## 📝 4. Format Làm Bài & Báo Cáo Day 27 (Day 27 Deliverables)
 
-* **Format chính:** **Markdown Docs & Interactive Dashboard / PDF Reports**
-  - **README.md:** Nơi tổng hợp thông tin team, chiến lược, chỉ số tổng quan và nhật ký cập nhật sản phẩm.
-  - **Metrics Pack (Day 23):** Thư mục lưu trữ 7 thẻ chỉ số và chu kỳ sản phẩm (`00` đến `07`).
-  - **Financial Model (Day 24):** File Excel 3-Tab (`TeamBMV_Day24_Financial_Model.xlsx`) stress-test dòng tiền & Unit Economics.
-  - **GTM & Monetization (Day 25):** One-Pager Document & Mô hình định giá sản phẩm AI.
-  - **Operating Dashboard (Day 26):** File Markdown `operating-dashboard.md` & PDF xuất báo cáo 2 trang `[Tên]_Day26_dashboard.pdf`.
-* **Địa điểm lưu trữ:** Tất cả được lưu và quản lý tập trung tại Repository GitHub này:  
-  `https://github.com/henryhoang1108/Track1_Day27_TeamBMV_EVAgent`
+* **Báo cáo nộp bài chính thức:** **`Day27_AI-Team-Lab_BMV.pdf`** *(Tối đa 4 trang, chuẩn 100% Rubric đánh giá)*
+  - **Trang 1 — Stakeholder Map & Strategy:**
+    - Ma trận 2 trục Influence × Interest và 4 quadrants (Champion, Blocker, Supporter, Bystander).
+    - Bảng định danh 7 stakeholder cụ thể và phân loại Stance (mức độ ủng hộ) kèm lý do thực tế.
+    - Chiến lược & hành động có hạn định cho **2 stakeholder cần tận dụng** (Mentor VinUni, 30 Tài xế Beta) và **2 stakeholder ưu tiên thuyết phục** (Đơn vị trạm sạc tư nhân, Admin Hội xe điện).
+  - **Trang 2 — Pitch & RACI:**
+    - Bản Pitch "Conclusion First" gửi Đơn vị Vận hành Trạm sạc Tư nhân (Đề xuất cốt lõi + 3 lý do + Bằng chứng số liệu thực chứng + Small ask 20 phút qua Google Meet).
+    - Xử lý phản biện (Objection Handling) lớn nhất về bảo mật dữ liệu và quá tải server với 3 giải pháp thực chứng.
+    - Cá nhân hóa bản pitch theo 2 vai trò Product Lead và Growth Lead.
+    - Ma trận RACI cho 6 công việc trọng yếu, đảm bảo **mỗi việc chỉ có duy nhất 1 người Accountable (A)**.
+  - **Trang 3 — AI Team Design:**
+    - Lựa chọn kiến trúc **Embedded Architecture (Kiến trúc Nhúng)** kèm 2 lý do cốt lõi (tinh gọn giảm hand-off latency + fast feedback loop) và sơ đồ trực quan.
+    - Phân loại Core Roles (cần ngay) và Extended Roles (mở rộng khi scale >1.000 users).
+    - Kế hoạch Priority Resourcing cho 3 Capability Gaps trọng yếu (Partner / Outsource / Hire) có thời hạn hoàn thành.
+    - Squad Goal Statement (Tuyên ngôn mục tiêu squad 90 ngày).
+  - **Trang 4 — Team Health & Growth Plan:**
+    - Bảng tự đánh giá sức khỏe đội ngũ 4 khía cạnh (Output AI, Tiến độ, Tinh thần, Tốc độ ra sản phẩm) thang điểm 1–5.
+    - Phân tích điểm nghẽn thấp nhất (Tốc độ ra sản phẩm: 3.25/5) đe dọa Cột mốc Gate 30.
+    - Nâng cấp năng lực theo Khung AI Competency (L2 Practitioner → L3 Builder về AI Evals & Telemetry cho Product Lead).
+    - Kế hoạch tăng trưởng 30 ngày gồm 3 hành động cụ thể có Owner, Deadline và Verifiable Output.
+
+* **Tài liệu nguồn Markdown chi tiết:**
+  - `Stakeholder Map & Strategy.md` (Gate 1)
+  - `Pitch & RACI.md` (Gate 2)
+  - `AI Team Design.md` (Gate 3)
+  - `Team Health & Growth Plan.md` (Gate 4)
 
 ---
 
@@ -68,26 +88,24 @@ Trong 1–3 tháng tới, team hướng tới việc hoàn thành 3 Cổng gác 
 ```text
 Track1_Day27_TeamBMV_EVAgent/
 ├── README.md                              # ★ Trang tổng quan dự án, thông tin team & mục tiêu 90 ngày
-├── day23-metrics-pack/                    # Metrics Pack (Activation, Engagement, Retention, Product Loop)
-│   ├── 00-du-an-persona-core-job.md
-│   ├── 01-core-action-card.md
-│   ├── 02-action-nature-card.md
-│   ├── 03-metric-system.md
-│   ├── 04-retention-definition.md
-│   ├── 05-product-loop.md
-│   ├── 06-tracking-nhanh.md
-│   └── 07-revision.md
-├── day24-financial-model/                 # Financial Model & Unit Economics
-│   ├── TeamBMV_Day24_Financial_Model.xlsx
-│   └── investor-decision-note.md
-├── day25-gtm-monetization/                # GTM Strategy & Pricing Model
-│   ├── gtm-one-pager.md
-│   └── monetization-model.xlsx
-└── day26-operating-dashboard/             # Operating Dashboard & 90-day Quality Gates
-    ├── operating-dashboard.md
-    ├── one-page-dashboard.md
-    └── TeamBMV_Day26_dashboard.pdf
+├── Day27_AI-Team-Lab_BMV.pdf              # 📄 File PDF nộp bài chính thức (chính xác 4 trang chuẩn Rubric)
+├── Stakeholder Map & Strategy.md          # Chi tiết Phase 1: Stakeholder Map & Chiến lược Quản trị
+├── Pitch & RACI.md                        # Chi tiết Phase 2: Pitch Conclusion First & Ma trận RACI
+├── AI Team Design.md                      # Chi tiết Phase 3: Thiết kế Đội ngũ AI & Priority Resourcing
+├── Team Health & Growth Plan.md           # Chi tiết Phase 4: Sức khỏe Đội ngũ & Kế hoạch 30 ngày
+└── generate_day27_pdf.py                  # Script Python tự động biên dịch HTML/CSS sang PDF qua Chrome Headless
 ```
 
 ---
-*Cập nhật lần cuối: August 2026 — Team BMV (VinUniversity AI Talent Program)*
+
+## ✅ 6. Kiểm tra Tiêu chí Trước khi Nộp Bài (Submission Checklist)
+
+- [x] **Repo đúng tên theo format:** `Track1_Day27_TeamBMV_EVAgent`
+- [x] **Repo có `README.md`:** Đầy đủ tên team, danh sách thành viên với mã học viên, tên dự án, mục tiêu 90 ngày.
+- [x] **Repo có đúng 01 file PDF bài làm:** `Day27_AI-Team-Lab_BMV.pdf`
+- [x] **PDF không quá 4 trang:** Chính xác 04 trang (Trang 1: Stakeholder, Trang 2: Pitch & RACI, Trang 3: AI Team Design, Trang 4: Team Health & Growth).
+- [x] **Repo mở quyền truy cập (Public):** Giảng viên và Mentor có thể xem trực tiếp.
+- [x] **Trưởng nhóm nộp link GitHub repo:** `https://github.com/henryhoang1108/Track1_Day27_TeamBMV_EVAgent`
+
+---
+*Cập nhật lần cuối: Tháng 08/2026 — Team BMV (VinUniversity AI Talent Program)*
